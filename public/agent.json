@@ -1,0 +1,32 @@
+{
+  "type": "https://eips.ethereum.org/EIPS/eip-8004#registration-v1",
+  "name": "Proofdesk",
+  "description": "Autonomous sponsor-vetting and creator ops agent with Dual-Lens X-Ray credential boundary, usebuy.ai x402 micropayments, and Altana EIP-7702 session key revocation on Celo Mainnet.",
+  "agentId": 10167,
+  "chainId": 42220,
+  "network": "eip155:42220",
+  "erc8021Tag": "celo_2473a9ea4724",
+  "altanaWallet": "0x0cf612D948db47F6E39267ee658fD607192ceCBC",
+  "ownerWallet": "0x7b9170FcB23e7CdE90F36B0d378a898734FD3a70",
+  "altanaKeystore": "0x83b30935f36d6ccf9B1ec3b5E47F2866b97cd27c",
+  "altanaController": "0x47bA5fc2A5b0Cc24BA3fAC9D4B59400eE9fd1D6",
+  "erc8004Registry": "0x8004BAa17C55a88189AE136b182e5fdA19dE9b63",
+  "x402Support": true,
+  "active": true,
+  "services": [
+    {
+      "name": "web",
+      "endpoint": "https://proofdesk.app"
+    },
+    {
+      "name": "x402-gateway",
+      "endpoint": "https://gateway.usebuy.ai/v1/catalog"
+    }
+  ],
+  "registrations": [
+    {
+      "agentId": 10167,
+      "agentRegistry": "eip155:42220:0x8004BAa17C55a88189AE136b182e5fdA19dE9b63"
+    }
+  ]
+}

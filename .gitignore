@@ -1,0 +1,13 @@
+node_modules/
+.next/
+out/
+.env
+.env.local
+.env*.local
+*.tsbuildinfo
+wallet-key.json
+*-key.json
+*.pem
+.vercel
+.netlify
+npm-debug.log*
