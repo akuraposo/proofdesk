@@ -12,8 +12,8 @@
 - **Tagline:** Autonomous sponsor-vetting and creator ops agent with zero-password Agent Vault sign-in, live `usebuy.ai` x402 micropayments, and Altana EIP-7702 session revocation on Celo Mainnet.
 - **Repository URL:** `https://github.com/akuraposo/proofdesk`
 - **Live Demo URL:** `https://proofdesk-celo.netlify.app`
-- **Demo Video (2:00):** `https://youtu.be/your-demo-video`
-- **Builder Contact / Handle:** `@your_handle` on X / Telegram
+- **Demo Video (2:48):** `https://youtu.be/iCCcwIfCOHo`
+- **Builder:** Agung Suryo (`agoenk.coeg4@gmail.com`)
 
 ## 2. Summary and user problem
 
