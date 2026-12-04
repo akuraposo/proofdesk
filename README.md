@@ -160,9 +160,14 @@ node scripts/celo-spike.mjs balance
 node scripts/celo-spike.mjs record-proof --tx 0x... --track "Agent Vault" --label "x402 usebuy.ai micropayment" --amount "0.005000"
 ```
 
-### 4. Running the web app
+### 4. Running tests and the web app
+
+Run the automated test suite (no secrets or live RPC keys required), linter, and production server:
 
 ```bash
+npm test
+npm run lint
+npm run typecheck
 npm run dev
 ```
 

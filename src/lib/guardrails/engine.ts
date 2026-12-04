@@ -8,7 +8,6 @@ import type {
   X402CallReceipt,
 } from "@/types/proofdesk";
 import {
-  ALTANA_KEYSTORE_ADDRESS,
   ALTANA_REVOKE_ERROR,
   DEFAULT_BUILDER_CODE,
 } from "@/lib/celo/client";
